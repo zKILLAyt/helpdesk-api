@@ -47,7 +47,7 @@ src/
 ### 1. Clone o repositorio
 
 ```bash
-git clone COLE_AQUI_O_LINK_DO_REPOSITORIO
+git clone https://github.com/zKILLAyt/helpdesk-api
 cd helpdesk-api
 ```
 
