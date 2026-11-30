@@ -1,4 +1,16 @@
+<div align="center">
+
 # HelpDesk API
+
+**Autenticação e gerenciamento de usuários**
+
+Node.js · Express · MySQL · JWT
+
+[![Saturno](https://img.shields.io/badge/SATURNO-Portfolio-74569B?style=flat-square)](https://gustavogomes.dev.br)
+
+</div>
+
+---
 
 API REST para um sistema de HelpDesk, desenvolvida com Node.js, Express e
 MySQL. O projeto possui cadastro de usuarios, login com JWT e uma rota
@@ -168,3 +180,8 @@ Authorization: Bearer SEU_TOKEN_JWT
 Desenvolvido por Gustavo Gomes.
 
 - GitHub: [zKILLAyt](https://github.com/zKILLAyt)
+
+
+---
+
+[Perfil do desenvolvedor](https://github.com/zKILLAyt) · [Portfólio](https://gustavogomes.dev.br)
